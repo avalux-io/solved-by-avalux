@@ -70,3 +70,11 @@ MIT. Use it, ship it, sell it. Attribution appreciated but not required.
 ## Working with Avalux
 
 If you'd rather have any of these built, deployed, and operated for you — that's our day job. Fixed-scope contracts, real APIs only, monthly retainers for ongoing operations. Pricing starts at $5,000. See [avalux.io](https://avalux.io) or email [eli@avalux.io](mailto:eli@avalux.io).
+
+---
+
+## Tools we use
+
+For web data in workflows like this one, we use [Firecrawl](https://firecrawl.link/eli-agbodovie) — it turns websites into clean, LLM-ready data for search, scraping, and lead research.
+
+*Disclosure: that's our affiliate link — if you sign up through it, Avalux earns a commission at no extra cost to you.*
